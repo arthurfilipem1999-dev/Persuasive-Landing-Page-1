@@ -42,11 +42,11 @@ export function PhoneMockup() {
             <div className="space-y-3">
               <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors cursor-pointer flex items-center gap-3">
                 <div className="w-6 h-6 rounded-full border border-white/30 flex items-center justify-center text-xs">A</div>
-                <span className="text-sm">Sydney</span>
+                <span className="text-sm">Sidney</span>
               </div>
               <div className="p-4 rounded-xl bg-green-500/20 border border-green-500 text-green-400 font-medium cursor-pointer flex items-center gap-3">
                 <div className="w-6 h-6 rounded-full bg-green-500 text-black flex items-center justify-center text-xs font-bold">B</div>
-                <span className="text-sm">Canberra</span>
+                <span className="text-sm">Camberra</span>
               </div>
               <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:bg-white/10 transition-colors cursor-pointer flex items-center gap-3">
                 <div className="w-6 h-6 rounded-full border border-white/30 flex items-center justify-center text-xs">C</div>
