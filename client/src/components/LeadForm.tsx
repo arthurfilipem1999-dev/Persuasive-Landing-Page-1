@@ -4,10 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Loader2, Mail } from "lucide-react";
 import { z } from "zod";
+import { useToast } from "@/hooks/use-toast";
 
 export function LeadForm() {
   const [email, setEmail] = useState("");
   const { mutate, isPending } = useCreateLead();
+  const { toast } = useToast();
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -17,11 +19,29 @@ export function LeadForm() {
     const result = emailSchema.safeParse(email);
     
     if (!result.success) {
+      toast({
+        title: "Erro",
+        description: "Por favor, insira um email válido.",
+        variant: "destructive",
+      });
       return; 
     }
 
     mutate({ email }, {
-      onSuccess: () => setEmail("")
+      onSuccess: () => {
+        setEmail("");
+        toast({
+          title: "Sucesso!",
+          description: "Você foi adicionado à lista de espera.",
+        });
+      },
+      onError: (error) => {
+        toast({
+          title: "Erro",
+          description: "Ocorreu um erro ao entrar na lista. Tente novamente.",
+          variant: "destructive",
+        });
+      }
     });
   };
 
