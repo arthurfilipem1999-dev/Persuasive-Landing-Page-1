@@ -42,6 +42,11 @@ export default function Home() {
     section?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const scrollToFeatures = () => {
+    const section = document.getElementById("features");
+    section?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-50 overflow-x-hidden font-sans">
       
@@ -88,6 +93,7 @@ export default function Home() {
                 </Button>
                 <Button 
                   variant="outline" 
+                  onClick={scrollToFeatures}
                   className="h-14 px-8 text-lg font-bold rounded-full border-white/10 bg-white/5 hover:bg-white/10 hover:text-white"
                 >
                   Saber mais
@@ -115,7 +121,7 @@ export default function Home() {
       </section>
 
       {/* 3. FEATURES / SHOWCASE */}
-      <section className="py-20 bg-slate-900/50 border-y border-white/5">
+      <section id="features" className="py-20 bg-slate-900/50 border-y border-white/5">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">O Que Você Vai Encontrar no QuizMaster</h2>
@@ -217,7 +223,7 @@ export default function Home() {
             <div className="bg-slate-900 rounded-3xl p-8 border border-white/10 flex flex-col">
               <h3 className="text-2xl font-bold text-slate-300">Essencial</h3>
               <div className="mt-4 mb-6">
-                <span className="text-4xl font-bold">R$ 9,90</span>
+                <span className="text-4xl font-bold">R$ 7,90</span>
                 <span className="text-slate-500">/único</span>
               </div>
               <ul className="space-y-4 mb-8 flex-1">
@@ -244,7 +250,7 @@ export default function Home() {
               <div className="bg-slate-900 rounded-[22px] p-8 h-full flex flex-col">
                 <h3 className="text-2xl font-bold text-white">Premium Master</h3>
                 <div className="mt-4 mb-6">
-                  <span className="text-5xl font-bold text-gradient">R$ 19,90</span>
+                  <span className="text-5xl font-bold text-gradient">R$ 14,90</span>
                   <span className="text-slate-500">/único</span>
                 </div>
                 <ul className="space-y-4 mb-8 flex-1">
@@ -265,8 +271,13 @@ export default function Home() {
                     Atualizações Prioritárias
                   </li>
                 </ul>
-                <Button className="w-full h-14 rounded-xl font-bold bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg shadow-accent/20 text-lg glow-accent animate-pulse">
-                  QUERO ACESSO TOTAL
+                <Button 
+                  asChild
+                  className="w-full h-14 rounded-xl font-bold bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg shadow-accent/20 text-lg glow-accent animate-pulse"
+                >
+                  <a href="https://pay.cakto.com.br/jdymv6u_770776" target="_blank" rel="noopener noreferrer">
+                    QUERO ACESSO TOTAL
+                  </a>
                 </Button>
                 <p className="text-center text-xs text-slate-500 mt-4">Pagamento único. Acesso vitalício.</p>
               </div>
@@ -341,7 +352,7 @@ export default function Home() {
           </div>
           
           <p className="text-xs text-slate-600 mt-12">
-            © 2024 QuizMaster. Todos os direitos reservados.
+            © 2026 QuizMaster. Todos os direitos reservados.
           </p>
         </div>
       </section>

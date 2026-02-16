@@ -9,24 +9,28 @@ const testimonials = [
     role: "Estudante",
     content: "Comecei por curiosidade e não consegui parar. As perguntas são desafiadoras na medida certa!",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop"
   },
   {
     name: "Carlos Mendes",
     role: "Engenheiro",
     content: "É viciante no bom sentido. Uso todo dia no ônibus para ir ao trabalho. Aprendi muito!",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop"
   },
   {
     name: "Juliana Costa",
     role: "Advogada",
     content: "O modo desafio é incrível para competir com amigos. Recomendo demais!",
     rating: 5,
+    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop"
   },
   {
     name: "Pedro Santos",
     role: "Designer",
     content: "Visual lindo e perguntas inteligentes. Finalmente um quiz que não trava e não tem anúncios chatos.",
     rating: 4,
+    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop"
   },
 ];
 
@@ -50,8 +54,8 @@ export function TestimonialCarousel() {
                 </div>
                 <p className="text-gray-300 mb-6 flex-grow italic">"{t.content}"</p>
                 <div className="flex items-center gap-3 mt-auto">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-purple-800 flex items-center justify-center font-bold text-sm">
-                    {t.name[0]}
+                  <div className="w-10 h-10 rounded-full overflow-hidden border border-white/10">
+                    <img src={t.image} alt={t.name} className="w-full h-full object-cover" />
                   </div>
                   <div>
                     <h4 className="font-bold text-sm text-white">{t.name}</h4>
