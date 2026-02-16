@@ -1,0 +1,190 @@
+Crie uma landing page altamente persuasiva, moderna, interativa e otimizada para conversão do aplicativo QuizMaster.
+
+A estrutura deve seguir o modelo da página de vendas dos prints enviados, porém adaptada totalmente para um app de perguntas e conhecimento geral com +400 perguntas interativas.
+
+A página deve gerar desejo, urgência e percepção de valor.
+
+🎨 IDENTIDADE VISUAL
+
+Paleta principal: azul escuro + roxo + gradientes vibrantes
+
+Destaques em verde para botões de CTA
+
+Visual moderno estilo app/game
+
+Design responsivo (mobile first)
+
+Animações suaves ao rolar (fade-in, slide-up)
+
+Microinterações em botões (hover animado)
+
+Ícones modernos e minimalistas
+
+Aparência premium
+
+📌 ESTRUTURA DA PÁGINA
+1️⃣ BARRA DE URGÊNCIA NO TOPO
+
+Faixa vermelha fixa com contagem regressiva:
+
+“🔥 DESCONTO ESPECIAL TERMINA HOJE!”
+
+Contador regressivo funcional (horas, minutos, segundos).
+
+2️⃣ HERO SECTION (PRIMEIRA DOBRA)
+
+Título grande e impactante:
+
+O Quiz Interativo Que Está Desafiando Mentes em Todo o Brasil 🧠🔥
++400 Perguntas Para Testar Sua Inteligência e Se Divertir de Verdade
+
+Subtítulo persuasivo:
+
+“Desafios envolventes, ranking competitivo e perguntas que vão testar seus limites.”
+
+Botão principal (verde chamativo):
+👉 QUERO TESTAR O QUIZMASTER AGORA
+
+Abaixo do botão:
+✔ Acesso imediato
+✔ Funciona no celular
+✔ Atualizações constantes
+
+Espaço reservado para VSL (o vídeo será adicionado depois)
+
+3️⃣ SEÇÃO: O QUE VOCÊ VAI ENCONTRAR NO QUIZMASTER
+
+Layout em card com mockup de celular ao lado.
+
+Texto:
+
+QuizMaster
+
++400 perguntas inteligentes
+
+Perguntas atualizadas frequentemente
+
+Ranking e sistema de pontuação
+
+Modo desafio
+
+Perguntas variadas (conhecimento geral, lógica, curiosidades)
+
+Design com fundo em gradiente azul/roxo.
+
+4️⃣ BENEFÍCIOS (4 OU 6 CARDS)
+
+Cards com ícones e efeito hover:
+
+🧠 Estimula o raciocínio
+🏆 Ranking competitivo
+⚡ Perguntas rápidas e envolventes
+📈 Evolua seu nível a cada rodada
+🎯 Ideal para jogar sozinho ou com amigos
+🔥 Atualizações constantes
+
+5️⃣ PROVA SOCIAL
+
+Seção com:
+
+⭐⭐⭐⭐⭐ avaliações
+
+Depoimentos fictícios realistas:
+
+“Comecei por curiosidade e não consegui parar.”
+“É viciante no bom sentido.”
+“Desafio meus amigos todo dia.”
+
+Layout em cards deslizantes (carrossel).
+
+6️⃣ SEÇÃO DE PLANOS
+
+Dois planos:
+
+Plano Essencial
+
+R$9,90
+✔ Acesso às +400 perguntas
+✔ Ranking
+✔ Atualizações
+
+Botão verde: COMEÇAR AGORA
+
+Plano Premium (DESTACADO)
+
+R$19,90
+✔ Tudo do Essencial
+✔ Perguntas exclusivas
+✔ Sem anúncios
+✔ Atualizações prioritárias
+✔ Recursos extras futuros
+
+Selo: “MAIS ESCOLHIDO”
+
+Botão verde destacado:
+👉 QUERO O PLANO PREMIUM
+
+7️⃣ GARANTIA
+
+Bloco com fundo roxo claro:
+
+🛡 Garantia de 7 dias
+“Teste sem risco. Se não gostar, devolvemos seu dinheiro.”
+
+Botão:
+COMPRAR COM SEGURANÇA
+
+8️⃣ FAQ (PERGUNTAS FREQUENTES)
+
+Funciona no celular?
+
+É pagamento único?
+
+Recebo acesso na hora?
+
+Preciso ter muito conhecimento?
+
+Formato accordion interativo.
+
+9️⃣ CTA FINAL FORTE
+
+Fundo escuro com gradiente.
+
+Título:
+
+🚀 Está Pronto Para Testar Sua Inteligência?
+
+Botão grande verde:
+
+👉 BAIXAR AGORA O QUIZMASTER
+
+Subtexto:
+
++400 perguntas esperando por você.
+
+⚙️ REQUISITOS TÉCNICOS
+
+HTML + CSS moderno
+
+Pode usar Tailwind ou Bootstrap
+
+Animações suaves
+
+Responsivo
+
+Código limpo e organizado
+
+Contador regressivo funcional
+
+Botões com efeito hover animado
+
+Estrutura pronta para integrar checkout depois
+
+🎯 OBJETIVO PRINCIPAL
+
+Criar desejo.
+Aumentar percepção de valor.
+Fazer o visitante sentir que está perdendo algo se não comprar.
+Passar a sensação de desafio, inteligência, competição e diversão.
+
+A linguagem deve ser envolvente, moderna e energética.
