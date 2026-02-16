@@ -250,7 +250,7 @@ export default function Home() {
               <div className="bg-slate-900 rounded-[22px] p-8 h-full flex flex-col">
                 <h3 className="text-2xl font-bold text-white">Premium Master</h3>
                 <div className="mt-4 mb-6">
-                  <span className="text-5xl font-bold text-gradient">R$ 14,90</span>
+                  <span className="text-5xl font-bold text-gradient">R$ 9,90</span>
                   <span className="text-slate-500">/único</span>
                 </div>
                 <ul className="space-y-4 mb-8 flex-1">
